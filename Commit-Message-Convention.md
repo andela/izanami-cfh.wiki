@@ -1,4 +1,4 @@
-### Format of the commit meassage
+# Format of the commit meassage
 
 ```<type>(<scope>): <subject> <BLANK LINE> <body> <BLANK LINE> <footer>```
 
